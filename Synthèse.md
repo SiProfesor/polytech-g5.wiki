@@ -1,12 +1,12 @@
 **# Welcome to the polytech-g5 wiki**
 
    Roles :
-Macia Jimmy =>   //
-Benjamin Feltin =>
-Aymen Damak =>
-Lucas Borg =>
-Loic Allegre =>
-Maxime Grausso =>
+Macia Jimmy =>  test1 //
+Benjamin Feltin => test2 //
+Aymen Damak => test3 //
+Lucas Borg => test4 //
+Loic Allegre => test 5//
+Maxime Grausso => test 6 //
 
 Synthèse : 
 
