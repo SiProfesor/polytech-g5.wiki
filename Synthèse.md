@@ -1,7 +1,7 @@
 **# Welcome to the polytech-g5 wiki**
 
    Roles :
-Macia Jimmy =>
+Macia Jimmy =>   //
 Benjamin Feltin =>
 Aymen Damak =>
 Lucas Borg =>
