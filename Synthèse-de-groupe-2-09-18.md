@@ -8,5 +8,4 @@ Nous nous sommes rencontrés jeudi 27/09/2018 dans une salle libre à Polytech. 
 
 Pour finir devons-nous réaliser une synthèse en algo ? Les contrôles d'algo sont annoncés ?
 
-Cordialement le groupe 5.
 
