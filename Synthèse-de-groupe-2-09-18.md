@@ -1,6 +1,6 @@
 **Roles :**
 ***
- Macia Jimmy => Synthèse // Benjamin Feltin => test2 // Aymen Damak => test3 // Lucas Borg => test4 // Loic Allegre => Modérateur// Maxime Grausso => Rédacteur//
+ Macia Jimmy => Synthèse // Benjamin Feltin => Organisateur // Aymen Damak => Coordinateur// Lucas Borg => Représentant// Loic Allegre => Modérateur// Maxime Grausso => Rédacteur//
 
 ## Synthèse Algèbre :
 
