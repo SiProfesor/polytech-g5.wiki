@@ -6,4 +6,4 @@ Nous nous sommes rencontrés vendredi 5/10/2018 dans une salle libre à Polytech
 
 Synthèse Algo : 
 
-Nous nous sommes rencontrés jeudi 4/10/2018, dans une salle libre à Polytech. Nous avons passé environ 2h/2h30 dessus, mais comme l'algèbre on est resté bloqué au bout d'un certain moment, nous avons eu des problèmes sur la partie incusion et union, en cherchant comme l'algèbre nous avons pu conclure sur l'exercice challenge.
+Nous nous sommes rencontrés jeudi 4/10/2018, dans une salle libre à Polytech. Nous avons passé environ 2h/2h30 dessus, mais comme pour l'algèbre nous sommes resté bloqué au bout d'un certain moment, nous avons eu des problèmes sur la partie inclusion et union, en cherchant comme l'algèbre nous avons pu conclure sur l'exercice challenge. Une partie du groupe n'a acquis toutes les notions à 100% pour l'instant.
