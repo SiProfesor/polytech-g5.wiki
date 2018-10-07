@@ -2,7 +2,7 @@ Macia Jimmy => Secrétaire et rédacteur // Benjamin Feltin => Coordinateur// Ay
 
 Synthèse Algèbre :
 
-Nous nous sommes rencontrés vendredi 5/10/2018 dans une salle libre à Polytech. Nous avons pu traiter l'exercice challenge de math jusqu'à l'étape numéro (iv). A cette étape, impossible d'établir un lien avec les questions précédentes, et nous avons eu du mal à comprendre le sens de la questions. Le weed-end nous nous sommes réunis une deuxième fois pour essayer d'aller au bout de cet exercice, après de nombreuses remises en question, recherches sur internet de ressources, débat, nous avons pu arriver au bout du devoir maison. Cependant, la (iv) et (v) reste encore très difficile pour l'emsemble de notre groupe, et un autre groupe avec qui nous avons pu parler.
+Nous nous sommes rencontrés vendredi 5/10/2018 dans une salle libre à Polytech. Nous avons pu traiter l'exercice challenge de math jusqu'à l'étape numéro (iv). A cette étape, impossible d'établir un lien avec les questions précédentes, et nous avons eu du mal à comprendre le sens de la question. Le week-end nous nous sommes réunis une deuxième fois pour essayer d'aller au bout de cet exercice, après de nombreuses remises en question, recherches sur internet de ressources, débat, nous avons pu arriver au bout du devoir maison. Cependant, la (iv) et (v) reste encore très difficile pour l'ensemble de notre groupe, et un autre groupe avec qui nous avons pu parler.
 
 Synthèse Algo : 
 
