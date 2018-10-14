@@ -1,4 +1,4 @@
-Macia Jimmy => Organisateur // Benjamin Feltin => Secrétaire // Aymen Damak => // Lucas Borg => // Loic Allegre => // Maxime Grauso => Modérateur//
+Macia Jimmy => Organisateur // Benjamin Feltin => Secrétaire et Rédacteur // Aymen Damak => // Lucas Borg => // Loic Allegre => // Maxime Grauso => Modérateur//
 
 Synthèse Algèbre :
 
