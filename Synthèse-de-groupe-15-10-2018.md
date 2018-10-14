@@ -6,4 +6,4 @@ Nous nous sommes rencontrés jeudi 11/10/2018 dans une salle libre à Polytech. 
 
 Synthèse Algo : 
 
-Nous nous sommes rencontrés vendredi 12/10/2018, dans une salle libre à Polytech. Après avoir implémenté les listes et les fonctions de bases, nous avons réfléchi à la question du tri. Mais on a pas réussi à déterminer quelle méthode était la plus optimale pour trier les listes (on a choisi le tri bulle car les autres tris de tableaux faisait des copies en mémoire). On a aussi eu du mal pour trouver un moyen d'optimiser les palindromes, donc comparer la liste et son inverse et minimiser les calculs sans pour autant perdre du temps
+Nous nous sommes rencontrés vendredi 12/10/2018, dans une salle libre à Polytech. Après avoir implémenté les listes et les fonctions de bases, nous avons réfléchi à la question du tri. Mais on a pas réussi à déterminer quelle méthode était la plus optimale pour trier les listes (on a choisi le tri bulle car les autres tris de tableaux faisait des copies en mémoire). On a aussi eu du mal pour trouver un moyen d'optimiser le test sur les palindromes.
